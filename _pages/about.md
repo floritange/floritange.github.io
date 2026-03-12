@@ -19,11 +19,15 @@ redirect_from:
 
 📚 **Biography:** Gou Tan (谭苟 in Chinese) is currently a 2nd-year Ph.D. student at [Sun Yat-Sen University (SYSU)](https://www.sysu.edu.cn/sysuen/), supervised by Prof. [Pengfei Chen](https://cse.sysu.edu.cn/teacher/ChenPengfei) and Prof. [Chuanfu Zhang](https://ssse.sysu.edu.cn/teacher/311). Recently, he was awarded a CSC (China Scholarship Council) fellowship, and he will join the [Singapore Management University (SMU)](https://rise.smu.edu.sg/), co-supervised by Prof. [SHAR Lwin Khin](https://faculty.smu.edu.sg/profile/shar-lwin-khin-6796) and Prof. [David Lo](http://www.mysmu.edu/faculty/davidlo/). He received a B.E. degree from Sun Yat-Sen University in 2022.
 
-💡**Research Interest**: AI Reliability, SE4AI, LLMOps, MLOps, AI4SE, AIOps.
+💡**Research Interest**: SE4AI (LLM/Agent Reliability, LLMOps) and AI4SE (AIOps, Code Vulnerability).
+
 <!-- Haiyu Huang is currently a research assistant at [Sun Yat-Sen University](https://cse.sysu.edu.cn/), advised by Professor [Pengfei Chen](https://cse.sysu.edu.cn/content/3747). Previously, he received a B.E. in CSE from Sun Yat-Sen University in 2023. He has interned at [Alibaba Cloud](https://cn.aliyun.com/), [Huawei](https://www.huawei.com/), and [Ant Group](https://www.antgroup.com/) in Cloud Native Application Performance Management related departments, developing algorithms and solving real-world problems. -->
 
+ <!-- **<font color="red">I’m looking for remote internships anytime, and full-time roles starting June 2027. </font>** -->
+ <span style="color:red; font-size:18px; font-weight:bold;">🎓 I'm looking for remote internships anytime, and full-time roles starting June 2027.</span>
 
 # 🔥 News
+- *2026.03*: &nbsp;🎉🎉 Our paper "LogFun: An Efficient Function-Level Log Management Framework for Systems Implemented with Python" was accepted by **<font color="red">JSS (CCF B)</font>**! Congrats to Min Li!
 - *2026.02*: &nbsp;🎉🎉 Our paper "LLMRCA: Multilevel Root Causes Analysis for LLM Applications Using Multimodal Observability Data" was accepted by **<font color="red">TOSEM (CCF A)</font>**!
 - *2026.02*: &nbsp;🎉🎉 Our paper "LogGen: Integrating Traditional Model and LLM with Code Analysis for Precise Log Generation" was accepted by **<font color="red">JSS (CCF B)</font>**! Congrats to Min Li!
 - *2025.12*: &nbsp;🎉🎉 Our paper "MetaRCA: A Generalizable Root Cause Analysis Framework for Cloud-Native Systems Powered by Meta Causal Knowledge" was accepted by **<font color="red">FSE'26 (CCF A)</font>**! Congrats to Shuai Liang!
@@ -60,6 +64,17 @@ redirect_from:
 
   <span style="font-size:14px;"> *ACM International Conference on the Foundations of Software Engineering (FSE'26), Montreal, Canada, July, 2026.* </span>
 
+  [[Paper]](https://arxiv.org/abs/2603.02032)
+  [Code]
+  [Slides]
+  [DOI]
+
+- &nbsp; <span class="badge" style="font-size:15px; background-color:#f4bc42; color:white;">JSS (CCF B)</span> &nbsp;**LogFun: An Efficient Function-Level Log Management Framework for Systems Implemented with Python**
+
+  <span style="font-size:14px;"> Min Li, **<font color="red">Gou Tan</font>**, Mingdong He, Guangba Yu, Pengfei Chen*, Chuanfu Zhang. </span>
+
+  <span style="font-size:14px;"> *Journal of Systems and Software.* </span>
+
   [Paper]
   [Code]
   [Slides]
@@ -74,7 +89,7 @@ redirect_from:
   [Paper]
   [Code]
   [Slides]
-  [DOI]
+  [[DOI]](https://www.sciencedirect.com/science/article/abs/pii/S0164121226000506)
 
 - &nbsp; <span class="badge" style="font-size:15px; background-color:#f4bc42; color:white;">SANER'26 (CCF B)</span> &nbsp;**ProfRCA: LLM-Enabled Fine-grained Root Cause Analysis with Continuous Profiling Data**
 
@@ -85,7 +100,7 @@ redirect_from:
   [Paper]
   [Code]
   [Slides]
-  [DOI]
+  [[DOI]](https://conf.researchr.org/details/saner-2026/saner-2026-papers/47/ProfRCA-LLM-Enabled-Fine-grained-Root-Cause-Analysis-with-Continuous-Profiling-Data)
 
 - &nbsp; <span class="badge" style="font-size:15px; background-color:#f4bc42; color:white;">ICSOC'25 (CCF B)</span> &nbsp;**MOTSAD: Multi-Objective Optimization for Time Series Anomaly Detection in Microservice**
 
@@ -96,7 +111,7 @@ redirect_from:
   [Paper]
   [[Code](https://github.com/IntelligentDDS/MOTSAD)]
   [Slides]
-  [DOI]
+  [[DOI]](https://link.springer.com/chapter/10.1007/978-981-95-5012-8_18)
 
 
 - &nbsp; <span class="badge" style="font-size:15px; background-color:#c00000; color:white;">ICSE'26 (CCF A)</span> &nbsp;**InferLog: Accelerating LLM Inference for Online Log Parsing via ICL-oriented Prefix Caching**
@@ -147,14 +162,16 @@ redirect_from:
 
 # 🎖 Honors and Awards
 - *2025.12* 3rd Prize (7/154), [The 3rd vivo BlueOS Innovation Competition](https://competition.openatom.tech/competitionInfo?id=49f0205ecd5c81c96381829456fef6a5#heading-0-0).
+- *2025.09* CSC (China Scholarship Council) Fellowship for Joint Ph.D. Training.
 - *2025.02* Merit Award (14/403), [The 2nd vivo BlueOS Innovation Competition](https://competition.atomgit.com/competitionInfo?id=4d59fdd1604b17529552a14449f5d460).
 - *2024.12* Bronze Award, "HUAWEI Cup" The 21st China Post-Graduate Mathematical Contest in Modeling.
 - *2023.12* 3rd Place, [2023 CCF International AIOps Challenge](https://www.aiops.cn/aiopschallenge/) (1st among student teams).
 
+
 # 👩🏻‍💻 Working Experience
 - <img src="./images/00_bytedance.png" alt="ByteDance" style="height: 22px; vertical-align: middle; margin-left: 4px;"> *2025.08 - Present*, ByteDance. AgentOps Research Intern, [Data Infrastructure - Volcano Engine Platform Architecture](https://jobs.volcengine.com/fyx/2025/join?token=MjsxNzUzODY3NTA2MzEyOzY2ODgyMzIyNjAwOTQ3NzI3NTA7NzUzMjgwMjI0OTc0MDgxNDU5OTsx).
   
-  <span style="font-size:14px;"> Collaborate with [Meng Wang](https://mengwangbupt.github.io/), [Yaozheng Fang](https://fangyaozheng.github.io/), and Guodong Li. Developed [Volcengine Agent Development Kit (VeADK)](https://github.com/volcengine/veadk-python). Focus on "Multi-Agent system evaluation and optimization". </span>
+  <span style="font-size:14px;"> Collaborate with [Meng Wang](https://mengwangbupt.github.io/), [Yaozheng Fang](https://fangyaozheng.github.io/), and Guodong Li. Developed [Volcengine Agent Development Kit (VeADK)](https://github.com/volcengine/veadk-python) and [AgentKit](https://github.com/bytedance/agentkit-samples). Focus on "Multi-Agent system evaluation and optimization". </span>
 
 
 # 📖 Educations
