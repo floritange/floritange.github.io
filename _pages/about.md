@@ -33,6 +33,7 @@ My research focuses on **SE4AI (LLM/Agent Reliability, LLMOps)** and **AI4SE (AI
 .htree ul { display: flex; flex-direction: column; padding-left: 1.5em; position: relative; list-style: none; margin: 0; }
 .htree > ul { padding-left: 0; }
 .htree li { display: flex; align-items: center; position: relative; padding: 0.18em 0; }
+.htree > ul > li { align-items: center; }
 .htree ul ul > li::before { content: ''; position: absolute; left: -1em; top: 0; height: 100%; border-left: 1.5px solid #c5d5e0; }
 .htree ul ul > li:first-child::before { top: 50%; height: 50%; }
 .htree ul ul > li:last-child::before { height: 50%; }
@@ -41,9 +42,9 @@ My research focuses on **SE4AI (LLM/Agent Reliability, LLMOps)** and **AI4SE (AI
 .htree ul ul > li:only-child::after { display: none; }
 .htree .nd { display: inline-flex; align-items: center; padding: 5px 14px; border-radius: 20px; font-size: 14px; line-height: 1.4; white-space: nowrap; flex-shrink: 0; }
 .htree .nd-rq { font-weight: 600; padding: 5px 16px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); border: 1px solid #d8e4ed; }
-.htree .rq1 { background: #e8f4fd; color: #2c5282; }
-.htree .rq2 { background: #e0f2e9; color: #276749; }
-.htree .rq3 { background: #fef9ef; color: #744210; }
+.htree .rq1 { background: #e8f4fd; color: #2c5282; transform: translateY(-5px); }
+.htree .rq2 { background: #e0f2e9; color: #276749; transform: translateY(-18px); }
+.htree .rq3 { background: #fef9ef; color: #744210; transform: translateY(-5px); }
 .htree .nd-sub { background: #f8f9fb; border: 1px solid #e2e8f0; color: #555; font-weight: 600; font-size: 14px; padding: 3px 10px; }
 .htree .leaf-wrap { display: flex; align-items: center; }
 .htree .pills { display: flex; flex-wrap: wrap; gap: 4px; margin-left: 0.6em; max-width: 520px; }
@@ -73,7 +74,7 @@ My research focuses on **SE4AI (LLM/Agent Reliability, LLMOps)** and **AI4SE (AI
   <li>
     <span class="nd nd-rq rq2">Q2: How to Improve Software Operations (AIOps)?</span>
     <ul>
-      <li><div class="leaf-wrap"><span class="nd nd-sub">Failure Diagnosis</span>
+      <li><div class="leaf-wrap"><span class="nd nd-sub">Fault Diagnosis</span>
         <div class="pills">
           <a class="pill" href="https://conf.researchr.org/profile/ase-2026/goutan">🔭 OpsLens<span class="v">ASE’26</span></a>
           <a class="pill" href="https://arxiv.org/abs/2603.02032">🧠 MetaRCA<span class="v">FSE’26</span></a>
