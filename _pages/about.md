@@ -30,7 +30,7 @@ redirect_from:
 
 # 🔬 Research Overview
 
-I study how to make LLM and agent systems more reliable. I also use AI to monitor software systems, diagnose failures, and improve code security.
+My research focuses on **SE4AI (LLM/Agent Reliability, LLMOps)** and **AI4SE (AIOps, Code Vulnerability)**. I make LLM and agent systems more reliable and easier to operate. I also use AI to monitor software systems, diagnose failures, and improve code security.
 
 <style>
 .htree { display: flex; align-items: flex-start; }
@@ -95,7 +95,7 @@ I study how to make LLM and agent systems more reliable. I also use AI to monito
     </ul>
   </li>
   <li>
-    <span class="nd nd-rq rq3">Q3: How to Improve Code Reliability and Security (DevOps)?</span>
+    <span class="nd nd-rq rq3">Q3: How to Improve Code Reliability and Security?</span>
     <ul><li><div class="leaf-wrap"><span class="nd nd-sub">Secure Code Intelligence</span>
       <div class="pills">
         <a class="pill" href="https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/163/Understanding-and-Improving-Model-Editing-for-Secure-Code-Generation">🔐 Model Editing <span class="v">ISSTA '26</span></a>
