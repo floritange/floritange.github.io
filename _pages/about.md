@@ -17,28 +17,116 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-📚 **Biography:** Gou Tan (谭苟 in Chinese) is currently a 2nd-year Ph.D. student at [Sun Yat-Sen University (SYSU)](https://www.sysu.edu.cn/sysuen/), supervised by Prof. [Pengfei Chen](https://cse.sysu.edu.cn/teacher/ChenPengfei) and Prof. [Chuanfu Zhang](https://ssse.sysu.edu.cn/teacher/311). Recently, he was awarded a CSC (China Scholarship Council) fellowship, and he will join the [Singapore Management University (SMU)](https://rise.smu.edu.sg/), co-supervised by Prof. [SHAR Lwin Khin](https://faculty.smu.edu.sg/profile/shar-lwin-khin-6796) and Prof. [David Lo](http://www.mysmu.edu/faculty/davidlo/). He received a B.E. degree from Sun Yat-Sen University in 2022.
+# 🙋 About Me
 
-💡**Research Interest**: SE4AI (LLM/Agent Reliability, LLMOps) and AI4SE (AIOps, Code Vulnerability).
+📚 **Biography:** Gou Tan (谭苟 in Chinese) is in the third year of his Ph.D. at [Sun Yat-Sen University (SYSU)](https://www.sysu.edu.cn/sysuen/), supervised by Prof. [Pengfei Chen](https://cse.sysu.edu.cn/teacher/ChenPengfei) and Prof. [Chuanfu Zhang](https://ssse.sysu.edu.cn/teacher/311). He is also a visiting student at [Singapore Management University (SMU)](https://rise.smu.edu.sg/), supported by a CSC (China Scholarship Council) fellowship and advised by Prof. [David Lo](http://www.mysmu.edu/faculty/davidlo/) and Prof. [SHAR Lwin Khin](https://faculty.smu.edu.sg/profile/shar-lwin-khin-6796). He received a B.E. degree from Sun Yat-Sen University in 2022.
 
 <!-- Haiyu Huang is currently a research assistant at [Sun Yat-Sen University](https://cse.sysu.edu.cn/), advised by Professor [Pengfei Chen](https://cse.sysu.edu.cn/content/3747). Previously, he received a B.E. in CSE from Sun Yat-Sen University in 2023. He has interned at [Alibaba Cloud](https://cn.aliyun.com/), [Huawei](https://www.huawei.com/), and [Ant Group](https://www.antgroup.com/) in Cloud Native Application Performance Management related departments, developing algorithms and solving real-world problems. -->
 
  <!-- **<font color="red">I’m looking for remote internships anytime, and full-time roles starting June 2027. </font>** -->
- <span style="color:red; font-size:18px; font-weight:bold;">🎓 I'm looking for remote internships anytime, and full-time roles starting June 2027.</span>
+ <span style="color:#d32f2f; font-size:16px; font-weight:bold;">🎓 I'm looking for remote internships anytime and full time roles starting in July 2027.</span>
+
+<span class="anchor" id="research-overview"></span>
+
+# 🔬 Research Overview
+
+I study how to make LLM and agent systems more reliable. I also use AI to monitor software systems, diagnose failures, and improve code security.
+
+<style>
+.htree { display: flex; align-items: flex-start; }
+.htree ul { display: flex; flex-direction: column; padding-left: 1.5em; position: relative; list-style: none; margin: 0; }
+.htree > ul { padding-left: 0; }
+.htree li { display: flex; align-items: center; position: relative; padding: 0.35em 0; }
+.htree ul ul > li::before { content: ''; position: absolute; left: -1em; top: 0; height: 100%; border-left: 1.5px solid #c5d5e0; }
+.htree ul ul > li:first-child::before { top: 50%; height: 50%; }
+.htree ul ul > li:last-child::before { height: 50%; }
+.htree ul ul > li:only-child::before { display: none; }
+.htree ul ul > li::after { content: ''; position: absolute; left: -1em; top: 50%; width: 1em; border-top: 1.5px solid #c5d5e0; }
+.htree ul ul > li:only-child::after { display: none; }
+.htree .nd { display: inline-flex; align-items: center; padding: 5px 14px; border-radius: 20px; font-size: 14px; line-height: 1.4; white-space: nowrap; flex-shrink: 0; }
+.htree .nd-rq { font-weight: 600; padding: 5px 16px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); border: 1px solid #d8e4ed; }
+.htree .rq1 { background: #e8f4fd; color: #2c5282; }
+.htree .rq2 { background: #e0f2e9; color: #276749; }
+.htree .rq3 { background: #fef9ef; color: #744210; }
+.htree .nd-sub { background: #f8f9fb; border: 1px solid #e2e8f0; color: #555; font-weight: 600; font-size: 14px; padding: 3px 10px; }
+.htree .leaf-wrap { display: flex; align-items: center; }
+.htree .pills { display: flex; flex-wrap: wrap; gap: 4px; margin-left: 0.6em; max-width: 520px; }
+.htree .pill { display: inline-block; padding: 2px 9px; border-radius: 12px; font-size: 14px; border: 1px solid #e8ecf1; background: #fff; color: #444; text-decoration: none; white-space: nowrap; }
+.htree .pill:hover { background: #f0f4ff; border-color: #a4c2f4; }
+.htree .pill .v { font-size: 14px; color: #888; margin-left: 2px; }
+@media (max-width: 768px) {
+  .htree ul { padding-left: 1.2em; }
+  .htree .pills { max-width: 50vw; }
+  .htree .nd { padding: 3px 10px; }
+  .htree .pill { padding: 4px 8px; }
+}
+</style>
+
+<div class="htree">
+<ul>
+  <li>
+    <span class="nd nd-rq rq1">Q1: How to Improve LLM and Agent Reliability (LLMOps)?</span>
+    <ul><li><div class="leaf-wrap"><span class="nd nd-sub">Reliability Analysis and Testing</span>
+      <div class="pills">
+        <a class="pill" href="https://conf.researchr.org/profile/ase-2026/goutan">💥 AgentChaos <span class="v">ASE '26</span></a>
+        <a class="pill" href="https://dl.acm.org/doi/10.1145/3806200">🔍 LLMRCA <span class="v">TOSEM</span></a>
+        <a class="pill" href="https://arxiv.org/abs/2601.05539">🧩 LIDL <span class="v">arXiv '26</span></a>
+        <a class="pill" href="https://dl.acm.org/doi/10.1145/3732777">📚 AI Failure Survey <span class="v">TOSEM</span></a>
+      </div></div></li></ul>
+  </li>
+  <li>
+    <span class="nd nd-rq rq2">Q2: How to Improve Software Operations (AIOps)?</span>
+    <ul>
+      <li><div class="leaf-wrap"><span class="nd nd-sub">Failure Diagnosis</span>
+        <div class="pills">
+          <a class="pill" href="https://conf.researchr.org/profile/ase-2026/goutan">🔭 OpsLens <span class="v">ASE '26</span></a>
+          <a class="pill" href="https://arxiv.org/abs/2603.02032">🧠 MetaRCA <span class="v">FSE '26</span></a>
+          <a class="pill" href="https://conf.researchr.org/details/saner-2026/saner-2026-papers/47/ProfRCA-LLM-Enabled-Fine-grained-Root-Cause-Analysis-with-Continuous-Profiling-Data">📊 ProfRCA <span class="v">SANER '26</span></a>
+        </div></div></li>
+      <li><div class="leaf-wrap"><span class="nd nd-sub">Operations Intelligence</span>
+        <div class="pills">
+          <a class="pill" href="https://arxiv.org/abs/2605.02906">🤖 OpsLLM <span class="v">ISSRE '26</span></a>
+          <a class="pill" href="https://arxiv.org/abs/2507.08523">⚡ InferLog <span class="v">ICSE '26</span></a>
+          <a class="pill" href="https://www.sciencedirect.com/science/article/abs/pii/S0164121226000506">📝 LogGen <span class="v">JSS</span></a>
+          <a class="pill" href="#selected-publications">🧾 LogFun <span class="v">JSS</span></a>
+          <a class="pill" href="https://link.springer.com/chapter/10.1007/978-981-95-5012-8_18">📈 MOTSAD <span class="v">ICSOC '25</span></a>
+          <a class="pill" href="https://ieeexplore.ieee.org/abstract/document/10366704">🧭 Data Drift <span class="v">QRS '23</span></a>
+        </div></div></li>
+    </ul>
+  </li>
+  <li>
+    <span class="nd nd-rq rq3">Q3: How to Improve Code Reliability and Security (DevOps)?</span>
+    <ul><li><div class="leaf-wrap"><span class="nd nd-sub">Secure Code Intelligence</span>
+      <div class="pills">
+        <a class="pill" href="https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/163/Understanding-and-Improving-Model-Editing-for-Secure-Code-Generation">🔐 Model Editing <span class="v">ISSTA '26</span></a>
+      </div></div></li></ul>
+  </li>
+</ul>
+</div>
+
+<span class="anchor" id="news"></span>
 
 # 🔥 News
-- *2026.03*: &nbsp;🎉🎉 Our paper "LogFun: An Efficient Function-Level Log Management Framework for Systems Implemented with Python" was accepted by **<font color="red">JSS (CCF B)</font>**! Congrats to Min Li!
-- *2026.02*: &nbsp;🎉🎉 Our paper "LLMRCA: Multilevel Root Causes Analysis for LLM Applications Using Multimodal Observability Data" was accepted by **<font color="red">TOSEM (CCF A)</font>**!
-- *2026.02*: &nbsp;🎉🎉 Our paper "LogGen: Integrating Traditional Model and LLM with Code Analysis for Precise Log Generation" was accepted by **<font color="red">JSS (CCF B)</font>**! Congrats to Min Li!
-- *2025.12*: &nbsp;🎉🎉 Our paper "MetaRCA: A Generalizable Root Cause Analysis Framework for Cloud-Native Systems Powered by Meta Causal Knowledge" was accepted by **<font color="red">FSE'26 (CCF A)</font>**! Congrats to Shuai Liang!
-- *2025.12*: &nbsp;🎉🎉 Our Agent-based C to Rust solutions won **3rd Prize** in [The 3rd vivo BlueOS Innovation Competition](https://competition.openatom.tech/competitionInfo?id=49f0205ecd5c81c96381829456fef6a5#heading-0-0).
-- *2025.12*: &nbsp;🎉🎉 Our paper "ProfRCA: LLM-Enabled Fine-grained Root Cause Analysis with Continuous Profiling Data" was accepted by **<font color="red">SANER'26 (CCF B)</font>**! Congrats to Siyuan!
-<!-- - *2025.10*: &nbsp;🎉🎉 Our paper "LLMRCA: Multilevel Root Cause Analysis for LLM Applications Using Multimodal Observability Data" was accepted by **<font color="red">TOSEM (CCF A)</font>**! -->
-- *2025.09*: &nbsp;🎉🎉 Our paper "MOTSAD: Multi-Objective Optimization for Time Series Anomaly Detection in Microservice" was accepted by **<font color="red">ICSOC'25 (CCF B)</font>**! Congrats to Xitao!
-- *2025.06*: &nbsp;🎉🎉 Our paper "InferLog: Accelerating LLM Inference for Online Log Parsing via ICL-oriented Prefix Caching" was accepted by **<font color="red">ICSE'26 (CCF A)</font>**! Congrats to Yilun!
-- *2025.04*: &nbsp;🎉🎉 Our paper "A Survey on Failure Analysis and Fault Injection in AI Systems" was accepted by **<font color="red">TOSEM (CCF A)</font>**! Congrats to Guangba!
-- *2023.12*: &nbsp;🎉🎉 Our LLM-based AIOps solutions won [3rd place🥉](https://mp.weixin.qq.com/s/KctBL78OgxSOzPXoeGfe5w) in the [2023 CCF International AIOps Challenge](https://www.aiops.cn/aiopschallenge/) \(1st🏅 among student teams\).
-- *2023.10*: &nbsp;🎉🎉 Our paper "Online Data Drift Detection for Anomaly Detection Services based on Deep Learning towards Multivariate Time Series" was accepted by **<font color="red">QRS'23 (CCF C)</font>**!
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.07]</span> Our papers **AgentChaos** and **OpsLens** were accepted by **ASE'26**!
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.07]</span> Our paper **OpsLLM** was accepted by **ISSRE'26**!
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.06]</span> Our paper **Understanding and Improving Model Editing for Secure Code Generation** was accepted by **ISSTA'26**!
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.05]</span> Our paper **Transferable Unsupervised Time Series Anomaly Detection** was accepted by **ICWS'26**!
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.03]</span> Our paper **LogFun** was accepted by **JSS**!
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.02]</span> Our paper **LLMRCA** was accepted by **TOSEM**!
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.02]</span> Our paper **LogGen** was accepted by **JSS**!
+- <span style="color: #4f6d8c; font-weight: 600;">[2025.12]</span> Our paper **MetaRCA** was accepted by **FSE'26**!
+- <span style="color: #4f6d8c; font-weight: 600;">[2025.12]</span> Our Agent-based C to Rust solutions won **3rd Prize** in [The 3rd vivo BlueOS Innovation Competition](https://competition.openatom.tech/competitionInfo?id=49f0205ecd5c81c96381829456fef6a5#heading-0-0).
+- <span style="color: #4f6d8c; font-weight: 600;">[2025.12]</span> Our paper **ProfRCA** was accepted by **SANER'26**!
+- <span style="color: #4f6d8c; font-weight: 600;">[2025.09]</span> Our paper **MOTSAD** was accepted by **ICSOC'25**!
+- <span style="color: #4f6d8c; font-weight: 600;">[2025.06]</span> Our paper **InferLog** was accepted by **ICSE'26**!
+- <span style="color: #4f6d8c; font-weight: 600;">[2025.04]</span> Our paper **A Survey on Failure Analysis and Fault Injection in AI Systems** was accepted by **TOSEM**!
+- <span style="color: #4f6d8c; font-weight: 600;">[2023.12]</span> Our LLM-based AIOps solutions won [3rd place](https://mp.weixin.qq.com/s/KctBL78OgxSOzPXoeGfe5w) in the [2023 CCF International AIOps Challenge](https://www.aiops.cn/aiopschallenge/) (1st among student teams).
+- <span style="color: #4f6d8c; font-weight: 600;">[2023.10]</span> Our paper **Online Data Drift Detection** was accepted by **QRS'23**!
+
+<!-- <details markdown="1">
+<summary>Earlier News</summary>
+
+</details> -->
 
 <!-- <span style="  display: inline-block;  padding: 2px 10px;  background-color: #c00000;  color: white;  border-radius: 999px;  font-weight: bold;  font-size: 14px;  font-family: sans-serif;">CCFA</span>
 <span style="  display: inline-block;  padding: 2px 10px;  background-color: #f4bc42;  color: white;  border-radius: 999px;  font-weight: bold;  font-size: 14px;  font-family: sans-serif;">CCFB</span>
@@ -46,150 +134,177 @@ redirect_from:
 <!-- - *2024.06*: &nbsp;🎉🎉 Our paper "TraStrainer: Adaptive Sampling for Distributed Traces with System Runtime State" has won an **<font color="red">ACM SIGSOFT Distinguished Paper award</font> 🏆**. -->
 
 
-# 📝 Publications 
-- &nbsp; <span class="badge" style="font-size:15px; background-color:#c00000; color:white;">TOSEM (CCF A)</span> &nbsp;**LLMRCA: Multilevel Root Causes Analysis for LLM Applications Using Multimodal Observability Data**
+<span class="anchor" id="selected-publications"></span>
 
-  <span style="font-size:14px;"> **<font color="red">Gou Tan</font>**, Zilong He, Min Li, Haiyu Huang, Yilun Wang, Pengfei Chen*, Giuliano Casale, Chuanfu Zhang. </span>
+# 📝 Selected Publications <span style="white-space:nowrap; margin-left:8px;"><span class="badge" style="font-size:14px; background-color:#c00000; color:white; border-radius:999px; font-weight:600; margin-left:4px;">CCF A</span><span class="badge" style="font-size:14px; background-color:#f4bc42; color:white; border-radius:999px; font-weight:600; margin-left:4px;">CCF B</span><span class="badge" style="font-size:14px; background-color:#8bc23f; color:white; border-radius:999px; font-weight:600; margin-left:4px;">CCF C</span></span>
 
-  <span style="font-size:14px;"> *ACM Transactions on Software Engineering and Methodology.* </span>
+- <span style="font-size:16px; font-weight:600;">AgentChaos: Chaos Engineering for Multi-Agent Systems via Programmatic Fault Injection</span>
 
-  [Paper]
+  <span style="font-size:14px;"> **<span style="color:#d32f2f;">Gou Tan</span>**, Zhensu Sun, Jieke Shi, Ting Zhang, Zilong He, Qingfu Wu, Shuai Liang, Weifeng Sun, Junda He, Pengfei Chen, Chuanfu Zhang, Lwin Khin Shar, David Lo. </span>
+
+  <span class="badge" style="font-size:14px; background-color:#c00000; color:white; border-radius:999px; font-weight:600;">ASE'26</span> <span style="font-size:14px;"> *International Conference on Automated Software Engineering.* </span>
+
+  [[Paper](https://conf.researchr.org/profile/ase-2026/goutan)]
+  [Code]
+
+- <span style="font-size:16px; font-weight:600;">LLMRCA: Multilevel Root Causes Analysis for LLM Applications Using Multimodal Observability Data</span>
+
+  <span style="font-size:14px;"> **<span style="color:#d32f2f;">Gou Tan</span>**, Zilong He, Min Li, Haiyu Huang, Yilun Wang, Pengfei Chen*, Giuliano Casale, Chuanfu Zhang. </span>
+
+  <span class="badge" style="font-size:14px; background-color:#c00000; color:white; border-radius:999px; font-weight:600;">TOSEM</span> <span style="font-size:14px;"> *ACM Transactions on Software Engineering and Methodology.* </span>
+
+  [[Paper](https://dl.acm.org/doi/10.1145/3806200)]
   [[Code](https://github.com/IntelligentDDS/LLMRCA)]
-  [Slides]
-  [DOI]
 
-- &nbsp; <span class="badge" style="font-size:15px; background-color:#c00000; color:white;">FSE'26 (CCF A)</span> &nbsp;**MetaRCA: A Generalizable Root Cause Analysis Framework for Cloud-Native Systems Powered by Meta Causal Knowledge**
+- <span style="font-size:16px; font-weight:600;">A Survey on Failure Analysis and Fault Injection in AI Systems</span>
 
-  <span style="font-size:14px;"> Shuai Liang, Pengfei Chen*, Bozhe Tian, **<font color="red">Gou Tan</font>**, Maohong Xu, Youjun Qu, Yahui Zhao, Yiduo Shang, Chongkang Tan. </span>
+  <span style="font-size:14px;"> Guangba Yu, **<span style="color:#d32f2f;">Gou Tan</span>**, Haojia Huang, Zhenyu Zhang, Pengfei Chen*, Roberto Natella, Zibin Zheng, Michael R. Lyu. </span>
 
-  <span style="font-size:14px;"> *ACM International Conference on the Foundations of Software Engineering (FSE'26), Montreal, Canada, July, 2026.* </span>
+  <span class="badge" style="font-size:14px; background-color:#c00000; color:white; border-radius:999px; font-weight:600;">TOSEM</span> <span style="font-size:14px;"> *ACM Transactions on Software Engineering and Methodology.* </span>
+
+  [[Paper](https://dl.acm.org/doi/10.1145/3732777)]
+  [Code]
+
+- <span style="font-size:16px; font-weight:600;">OpsLens: Runbook-Free Root Cause Analysis with Multi-Modal Agents and Tool-Quality Control</span>
+
+  <span style="font-size:14px;"> Haiyu Huang, Jiewei Lyu, **<span style="color:#d32f2f;">Gou Tan</span>**, Pengfei Chen*, Zhihan Jiang, Guangba Yu, Penghui Mi, Fuqiang Wang, Jian Han, Chongkang Tan, Michael R. Lyu. </span>
+
+  <span class="badge" style="font-size:14px; background-color:#c00000; color:white; border-radius:999px; font-weight:600;">ASE'26</span> <span style="font-size:14px;"> *International Conference on Automated Software Engineering.* </span>
+
+  [[Paper](https://conf.researchr.org/profile/ase-2026/goutan)]
+  [Code]
+
+- <span style="font-size:16px; font-weight:600;">MetaRCA: A Generalizable Root Cause Analysis Framework for Cloud-Native Systems Powered by Meta Causal Knowledge</span>
+
+  <span style="font-size:14px;"> Shuai Liang, Pengfei Chen*, Bozhe Tian, **<span style="color:#d32f2f;">Gou Tan</span>**, Maohong Xu, Youjun Qu, Yahui Zhao, Yiduo Shang, Chongkang Tan. </span>
+
+  <span class="badge" style="font-size:14px; background-color:#c00000; color:white; border-radius:999px; font-weight:600;">FSE'26</span> <span style="font-size:14px;"> *ACM International Conference on the Foundations of Software Engineering.* </span>
 
   [[Paper]](https://arxiv.org/abs/2603.02032)
   [Code]
-  [Slides]
-  [DOI]
 
-- &nbsp; <span class="badge" style="font-size:15px; background-color:#f4bc42; color:white;">JSS (CCF B)</span> &nbsp;**LogFun: An Efficient Function-Level Log Management Framework for Systems Implemented with Python**
+- <span style="font-size:16px; font-weight:600;">Understanding and Improving Model Editing for Secure Code Generation</span>
 
-  <span style="font-size:14px;"> Min Li, **<font color="red">Gou Tan</font>**, Mingdong He, Guangba Yu, Pengfei Chen*, Chuanfu Zhang. </span>
+  <span style="font-size:14px;"> Weifeng Sun, Quanjun Zhang, Yuchen Chen, Chengran Yang, **<span style="color:#d32f2f;">Gou Tan</span>**, David Lo. </span>
 
-  <span style="font-size:14px;"> *Journal of Systems and Software.* </span>
+  <span class="badge" style="font-size:14px; background-color:#c00000; color:white; border-radius:999px; font-weight:600;">ISSTA'26</span> <span style="font-size:14px;"> *ACM SIGSOFT International Symposium on Software Testing and Analysis.* </span>
 
-  [Paper]
+  [[Paper](https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/163/Understanding-and-Improving-Model-Editing-for-Secure-Code-Generation)]
   [Code]
-  [Slides]
-  [DOI]
 
-- &nbsp; <span class="badge" style="font-size:15px; background-color:#f4bc42; color:white;">JSS (CCF B)</span> &nbsp;**LogGen: Integrating Traditional Model and LLM with Code Analysis for Precise Log Generation**
+- <span style="font-size:16px; font-weight:600;">InferLog: Accelerating LLM Inference for Online Log Parsing via ICL-oriented Prefix Caching</span>
 
-  <span style="font-size:14px;"> Min Li, **<font color="red">Gou Tan</font>**,  Pengfei Chen*, Chuanfu Zhang. </span>
+  <span style="font-size:14px;"> Yilun Wang, Pengfei Chen*, Haiyu Huang, Zilong He, **<span style="color:#d32f2f;">Gou Tan</span>**, Chuanfu Zhang, Jingkai He, Zibin Zheng. </span>
 
-  <span style="font-size:14px;"> *Journal of Systems and Software.* </span>
-
-  [Paper]
-  [Code]
-  [Slides]
-  [[DOI]](https://www.sciencedirect.com/science/article/abs/pii/S0164121226000506)
-
-- &nbsp; <span class="badge" style="font-size:15px; background-color:#f4bc42; color:white;">SANER'26 (CCF B)</span> &nbsp;**ProfRCA: LLM-Enabled Fine-grained Root Cause Analysis with Continuous Profiling Data**
-
-  <span style="font-size:14px;"> Siyuan Ye, **<font color="red">Gou Tan</font>**, Wanqi Yang, and Pengfei Chen*. </span>
-
-  <span style="font-size:14px;"> *The 33rd IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER'26), Limassol, Cyprus, March 2026.* </span>
-
-  [Paper]
-  [Code]
-  [Slides]
-  [[DOI]](https://conf.researchr.org/details/saner-2026/saner-2026-papers/47/ProfRCA-LLM-Enabled-Fine-grained-Root-Cause-Analysis-with-Continuous-Profiling-Data)
-
-- &nbsp; <span class="badge" style="font-size:15px; background-color:#f4bc42; color:white;">ICSOC'25 (CCF B)</span> &nbsp;**MOTSAD: Multi-Objective Optimization for Time Series Anomaly Detection in Microservice**
-
-  <span style="font-size:14px;"> Xitao Tang, **<font color="red">Gou Tan</font>** and Pengfei Chen*. </span>
-
-  <span style="font-size:14px;"> *The 23rd International Conference on Service-Oriented Computing (ICSOC'25), Shenzhen, China, December 2025.* </span>
-
-  [Paper]
-  [[Code](https://github.com/IntelligentDDS/MOTSAD)]
-  [Slides]
-  [[DOI]](https://link.springer.com/chapter/10.1007/978-981-95-5012-8_18)
-
-
-- &nbsp; <span class="badge" style="font-size:15px; background-color:#c00000; color:white;">ICSE'26 (CCF A)</span> &nbsp;**InferLog: Accelerating LLM Inference for Online Log Parsing via ICL-oriented Prefix Caching**
-
-  <span style="font-size:14px;"> Yilun Wang, Pengfei Chen*, Haiyu Huang, Zilong He, **<font color="red">Gou Tan</font>**, Chuanfu Zhang, Jingkai He, Zibin Zheng. </span>
-
-  <span style="font-size:14px;"> *2026 IEEE/ACM International Conference on Software Engineering (ICSE'26), Rio de Janeiro, Brazil, April 2026.* </span>
+  <span class="badge" style="font-size:14px; background-color:#c00000; color:white; border-radius:999px; font-weight:600;">ICSE'26</span> <span style="font-size:14px;"> *IEEE/ACM International Conference on Software Engineering.* </span>
 
   [[Paper](https://arxiv.org/abs/2507.08523)]
   [[Code](https://github.com/wiluen/InferLog)]
-  [Slides]
-  [DOI]
 
+- <span style="font-size:16px; font-weight:600;">OpsLLM: Construction of Large Language Model for Software Operations with Multi-stage Learning</span>
 
-- &nbsp; <span class="badge" style="font-size:15px; background-color:#c00000; color:white;">TOSEM (CCF A)</span> &nbsp;**A Survey on Failure Analysis and Fault Injection in AI Systems**
+  <span style="font-size:14px;"> Jingkai He, Pengfei Chen*, Chenghui Wu, Shuang Liang, Ye Li, **<span style="color:#d32f2f;">Gou Tan</span>**, Xidao Wen, Chuanfu Zhang, Fang Situ, Qi Zhou. </span>
 
-  <span style="font-size:14px;"> Guangba Yu, **<font color="red">Gou Tan</font>**, Haojia Huang, Zhenyu Zhang, Pengfei Chen*, Roberto Natella, Zibin Zheng, Michael R. Lyu. </span>
+  <span class="badge" style="font-size:14px; background-color:#f4bc42; color:white; border-radius:999px; font-weight:600;">ISSRE'26</span> <span style="font-size:14px;"> *International Symposium on Software Reliability Engineering.* </span>
 
-  <span style="font-size:14px;"> *ACM Transactions on Software Engineering and Methodology.* </span>
-
-  [[Paper](./files/tosem25/tosem25_AIFailure.pdf)]
+  [[Paper](https://arxiv.org/abs/2605.02906)]
   [Code]
-  [Slides]
-  [[DOI](https://dl.acm.org/doi/10.1145/3732777)]
 
+- <span style="font-size:16px; font-weight:600;">Transferable Unsupervised Time Series Anomaly Detection with Mixture-of-Experts for Web Systems</span>
 
-- &nbsp; <span class="badge" style="font-size:15px; background-color:#8bc23f; color:white;">QRS'23 (CCF C)</span> &nbsp;**Online Data Drift Detection for Anomaly Detection Services based on Deep Learning towards Multivariate Time Series**
+  <span style="font-size:14px;"> Weiwei Huang, **<span style="color:#d32f2f;">Gou Tan</span>**, Pengfei Chen*. </span>
 
-  <span style="font-size:14px;"> **<font color="red">Gou Tan</font>**, Pengfei Chen*, and Min Li. </span>
+  <span class="badge" style="font-size:14px; background-color:#f4bc42; color:white; border-radius:999px; font-weight:600;">ICWS'26</span> <span style="font-size:14px;"> *IEEE International Conference on Web Services.* </span>
 
-  <span style="font-size:14px;"> *2023 IEEE 23rd International Conference on Software Quality, Reliability, and Security (QRS'23), Chiang Mai, Thailand, October 2023.* </span>
-
-  [[Paper](./files/qrs23/qrs23.pdf)]
+  [Paper]
   [Code]
-  [[Slides](./files/qrs23/qrs23_slides.pdf)]
-  [[DOI](https://ieeexplore.ieee.org/abstract/document/10366704)]
+
+- <span style="font-size:16px; font-weight:600;">ProfRCA: LLM-Enabled Fine-grained Root Cause Analysis with Continuous Profiling Data</span>
+
+  <span style="font-size:14px;"> Siyuan Ye, **<span style="color:#d32f2f;">Gou Tan</span>**, Wanqi Yang, and Pengfei Chen*. </span>
+
+  <span class="badge" style="font-size:14px; background-color:#f4bc42; color:white; border-radius:999px; font-weight:600;">SANER'26</span> <span style="font-size:14px;"> *IEEE International Conference on Software Analysis, Evolution and Reengineering.* </span>
+
+  [[Paper]](https://conf.researchr.org/details/saner-2026/saner-2026-papers/47/ProfRCA-LLM-Enabled-Fine-grained-Root-Cause-Analysis-with-Continuous-Profiling-Data)
+  [Code]
+
+- <span style="font-size:16px; font-weight:600;">MOTSAD: Multi-Objective Optimization for Time Series Anomaly Detection in Microservice</span>
+
+  <span style="font-size:14px;"> Xitao Tang, **<span style="color:#d32f2f;">Gou Tan</span>** and Pengfei Chen*. </span>
+
+  <span class="badge" style="font-size:14px; background-color:#f4bc42; color:white; border-radius:999px; font-weight:600;">ICSOC'25</span> <span style="font-size:14px;"> *International Conference on Service-Oriented Computing.* </span>
+
+  [[Paper]](https://link.springer.com/chapter/10.1007/978-981-95-5012-8_18)
+  [[Code](https://github.com/IntelligentDDS/MOTSAD)]
+
+- <span style="font-size:16px; font-weight:600;">LogGen: Integrating Traditional Model and LLM with Code Analysis for Precise Log Generation</span>
+
+  <span style="font-size:14px;"> Min Li, **<span style="color:#d32f2f;">Gou Tan</span>**,  Pengfei Chen*, Chuanfu Zhang. </span>
+
+  <span class="badge" style="font-size:14px; background-color:#f4bc42; color:white; border-radius:999px; font-weight:600;">JSS</span> <span style="font-size:14px;"> *Journal of Systems and Software.* </span>
+
+  [[Paper]](https://www.sciencedirect.com/science/article/abs/pii/S0164121226000506)
+  [Code]
+
+- <span style="font-size:16px; font-weight:600;">LogFun: An Efficient Function-Level Log Management Framework for Systems Implemented with Python</span>
+
+  <span style="font-size:14px;"> Min Li, **<span style="color:#d32f2f;">Gou Tan</span>**, Mingdong He, Guangba Yu, Pengfei Chen*, Chuanfu Zhang. </span>
+
+  <span class="badge" style="font-size:14px; background-color:#f4bc42; color:white; border-radius:999px; font-weight:600;">JSS</span> <span style="font-size:14px;"> *Journal of Systems and Software.* </span>
+
+  [Paper]
+  [Code]
+
+- <span style="font-size:16px; font-weight:600;">Online Data Drift Detection for Anomaly Detection Services based on Deep Learning towards Multivariate Time Series</span>
+
+  <span style="font-size:14px;"> **<span style="color:#d32f2f;">Gou Tan</span>**, Pengfei Chen*, and Min Li. </span>
+
+  <span class="badge" style="font-size:14px; background-color:#8bc23f; color:white; border-radius:999px; font-weight:600;">QRS'23</span> <span style="font-size:14px;"> *IEEE International Conference on Software Quality, Reliability, and Security.* </span>
+
+  [[Paper](https://ieeexplore.ieee.org/abstract/document/10366704)]
+  [Code]
+
+<span class="anchor" id="under-review"></span>
 
 # 💯 Under Review
-- &nbsp; <span class="badge" style="font-size:15px;">26</span> &nbsp;**LIDL: LLM Integration Defect Localization via Knowledge Graph-Enhanced Multi-Agent Analysis**
+- <span style="font-size:16px; font-weight:600;">LIDL: LLM Integration Defect Localization via Knowledge Graph-Enhanced Multi-Agent Analysis</span>
 
-  <span style="font-size:14px;"> **<font color="red">Gou Tan</font>**, Zilong He, Min Li, Pengfei Chen, Jieke Shi, Zhensu Sun, Ting Zhang, Danwen Chen, Lwin Khin Shar, Chuanfu Zhang, David Lo. </span>
-  
-  [[Paper](https://arxiv.org/abs/2601.05539)]
-  [Code]
-  [Slides]
-  [DOI]
+  <span style="font-size:14px;"> **<span style="color:#d32f2f;">Gou Tan</span>**, Zilong He, Min Li, Pengfei Chen, Jieke Shi, Zhensu Sun, Ting Zhang, Danwen Chen, Lwin Khin Shar, Chuanfu Zhang, David Lo. </span>
 
+  <span class="badge" style="font-size:14px; background-color:#00369f; color:white; border-radius:999px; font-weight:600;">arXiv'26</span> [[Paper](https://arxiv.org/abs/2601.05539)] [Code]
+
+
+<span class="anchor" id="honors-and-awards"></span>
 
 # 🎖 Honors and Awards
-- *2025.12* 3rd Prize (7/154), [The 3rd vivo BlueOS Innovation Competition](https://competition.openatom.tech/competitionInfo?id=49f0205ecd5c81c96381829456fef6a5#heading-0-0).
-- *2025.09* CSC (China Scholarship Council) Fellowship for Joint Ph.D. Training.
-- *2025.02* Merit Award (14/403), [The 2nd vivo BlueOS Innovation Competition](https://competition.atomgit.com/competitionInfo?id=4d59fdd1604b17529552a14449f5d460).
-- *2024.12* Bronze Award, "HUAWEI Cup" The 21st China Post-Graduate Mathematical Contest in Modeling.
-- *2023.12* 3rd Place, [2023 CCF International AIOps Challenge](https://www.aiops.cn/aiopschallenge/) (1st among student teams).
+- <span style="color: #4f6d8c; font-weight: 600;">[2025.12]</span> 3rd Prize (7/154), [The 3rd vivo BlueOS Innovation Competition](https://competition.openatom.tech/competitionInfo?id=49f0205ecd5c81c96381829456fef6a5#heading-0-0).
+- <span style="color: #4f6d8c; font-weight: 600;">[2025.09]</span> CSC (China Scholarship Council) Fellowship for Joint Ph.D. Training.
+- <span style="color: #4f6d8c; font-weight: 600;">[2025.02]</span> Merit Award (14/403), [The 2nd vivo BlueOS Innovation Competition](https://competition.atomgit.com/competitionInfo?id=4d59fdd1604b17529552a14449f5d460).
+- <span style="color: #4f6d8c; font-weight: 600;">[2024.12]</span> Bronze Award, "HUAWEI Cup" The 21st China Post-Graduate Mathematical Contest in Modeling.
+- <span style="color: #4f6d8c; font-weight: 600;">[2023.12]</span> 3rd Place, [2023 CCF International AIOps Challenge](https://www.aiops.cn/aiopschallenge/) (1st among student teams).
 
+
+<span class="anchor" id="working-experience"></span>
 
 # 👩🏻‍💻 Working Experience
-- <img src="./images/00_bytedance.png" alt="ByteDance" style="height: 22px; vertical-align: middle; margin-left: 4px;"> *2025.08 - Present*, ByteDance. AgentOps Research Intern, [Data Infrastructure - Volcano Engine Platform Architecture](https://jobs.volcengine.com/fyx/2025/join?token=MjsxNzUzODY3NTA2MzEyOzY2ODgyMzIyNjAwOTQ3NzI3NTA7NzUzMjgwMjI0OTc0MDgxNDU5OTsx).
+- <img src="./images/00_bytedance.png" alt="ByteDance" style="height: 22px; vertical-align: middle; margin-left: 4px;"> <span style="color: #4f6d8c; font-weight: 600;">[2025.08 - Present]</span> ByteDance. AgentOps Research Intern, [Data Infrastructure - Volcano Engine Platform Architecture](https://jobs.volcengine.com/fyx/2025/join?token=MjsxNzUzODY3NTA2MzEyOzY2ODgyMzIyNjAwOTQ3NzI3NTA7NzUzMjgwMjI0OTc0MDgxNDU5OTsx).
   
   <span style="font-size:14px;"> Collaborate with [Meng Wang](https://mengwangbupt.github.io/), [Yaozheng Fang](https://fangyaozheng.github.io/), and Guodong Li. Developed [Volcengine Agent Development Kit (VeADK)](https://github.com/volcengine/veadk-python) and [AgentKit](https://github.com/bytedance/agentkit-samples). Focus on "Multi-Agent system evaluation and optimization". </span>
 
 
-# 📖 Educations
-- <img src="./images/01_sysu.png" alt="SYSU" style="height: 22px; vertical-align: middle; margin-left: 4px;"> *2022.09 - Present*, Ph.D. student (Master's and Ph.D. combined program), Sun Yat-sen University (SYSU).
-- <img src="./images/02_smu.png" alt="SMU" style="height: 22px; vertical-align: middle; margin-left: 4px;"> *2025.12 - 2026.12*, Visiting Scholar, Singapore Management University (SMU).
-- <img src="./images/01_sysu.png" alt="SYSU" style="height: 22px; vertical-align: middle; margin-left: 4px;"> *2018.09 - 2022.06*, Bachelor degree, Sun Yat-sen University (SYSU).
+<span class="anchor" id="education"></span>
 
-<!-- <a href="https://clustrmaps.com/site/1c4nh"  title="ClustrMaps"><img src="//www.clustrmaps.com/map_v2.png?d=f-lKHy6Grjqk77yNA1otBlUuiz92j29HbqsGM8PbneY&cl=ffffff" /></a> -->
-<a href="https://clustrmaps.com/site/1c4nh"  title="ClustrMaps">
-  <img 
-    src="//www.clustrmaps.com/map_v2.png?d=f-lKHy6Grjqk77yNA1otBlUuiz92j29HbqsGM8PbneY&cl=ffffff" 
-    style="display: block; margin: 0 auto; width: auto; /* 你可以根据需要调整宽度 */" 
-  />
-</a>
+# 📖 Education
+- <img src="./images/01_sysu.png" alt="SYSU" style="height: 22px; vertical-align: middle; margin-left: 4px;"> <span style="color: #4f6d8c; font-weight: 600;">[2022.09 - Present]</span> Ph.D. student (Master's and Ph.D. combined program), Sun Yat-sen University (SYSU).
+- <img src="./images/02_smu.png" alt="SMU" style="height: 25px; vertical-align: middle; margin-left: 4px;"> <span style="color: #4f6d8c; font-weight: 600;">[2025.12 - 2026.12]</span> Visiting Student, Singapore Management University (SMU).
+- <img src="./images/01_sysu.png" alt="SYSU" style="height: 22px; vertical-align: middle; margin-left: 4px;"> <span style="color: #4f6d8c; font-weight: 600;">[2018.09 - 2022.06]</span> Bachelor's degree, Sun Yat-sen University (SYSU).
 
-<!-- 页面最后更新时间 -->
-<div style="text-align: right; margin-top: 0px; padding-right: 20px; color: #999; font-size: 12px;">
-    Last Updated: <span id="last-updated"></span>
+<script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=D6FRJX66V-M-R67yuhroogjJyWaocMUWtXa6kxcjAJU&cl=ffffff&w=a"></script>
+
+<!-- 页面最后更新时间及版权信息 -->
+<div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px; color: #999; font-size: 12px;">
+    <span>Last Updated: <span id="last-updated"></span></span>
+    <span>Copyright © 2026 Gou Tan</span>
 </div>
 
 <script>
@@ -206,6 +321,7 @@ redirect_from:
     
     updateLastUpdated();
 </script>
+
   <!-- - GPA: 4.1/5.0; Rank: Top 10% -->
 
 <!-- # 💬 Services
