@@ -285,10 +285,16 @@ My research focuses on **SE4AI (LLM/Agent Reliability, LLMOps)** and **AI4SE (AI
 - <img src="./images/02_smu.png" alt="SMU" style="height: 25px; vertical-align: middle; margin-left: 4px;"> <span style="color: #4f6d8c; font-weight: 600;">[2025.12 - 2026.12]</span> Visiting Student, Singapore Management University (SMU).
 - <img src="./images/01_sysu.png" alt="SYSU" style="height: 22px; vertical-align: middle; margin-left: 4px;"> <span style="color: #4f6d8c; font-weight: 600;">[2018.09 - 2022.06]</span> Bachelor's degree, Sun Yat-sen University (SYSU).
 
+<!--
 <div style="text-align: center; margin-top: 20px;">
   <a href="https://info.flagcounter.com/ruGe" title="Flag Counter">
     <img src="https://s01.flagcounter.com/count2/ruGe/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_10/viewers_0/labels_0/pageviews_0/flags_0/percent_0/" alt="Flag Counter" style="border: 0; max-width: 100%; height: auto;">
   </a>
+</div>
+-->
+
+<div style="text-align: center; margin-top: 20px;">
+  <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?cl=ffffff&w=260&t=n&d=D6FRJX66V-M-R67yuhroogjJyWaocMUWtXa6kxcjAJU"></script>
 </div>
 
 <!-- 页面最后更新时间及版权信息 -->
