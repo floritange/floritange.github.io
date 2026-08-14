@@ -65,7 +65,7 @@ My research focuses on **SE4AI (LLM/Agent Reliability, LLMOps)** and **AI4SE (AI
     <span class="nd nd-rq rq1">Q1: How to Improve LLM and Agent Reliability (LLMOps)?</span>
     <ul><li><div class="leaf-wrap"><span class="nd nd-sub">Reliability Analysis and Testing</span>
       <div class="pills">
-        <a class="pill" href="https://conf.researchr.org/profile/ase-2026/goutan">💥 AgentChaos<span class="v">ASE’26</span></a>
+        <a class="pill" href="https://arxiv.org/abs/2608.06790">💥 AgentChaos<span class="v">ASE’26</span></a>
         <a class="pill" href="https://dl.acm.org/doi/10.1145/3806200">🔍 LLMRCA<span class="v">TOSEM</span></a>
         <a class="pill" href="https://arxiv.org/abs/2601.05539">🧩 LIDL<span class="v">arXiv’26</span></a>
         <a class="pill" href="https://dl.acm.org/doi/10.1145/3732777">📚 AI Failure Survey<span class="v">TOSEM</span></a>
@@ -76,9 +76,9 @@ My research focuses on **SE4AI (LLM/Agent Reliability, LLMOps)** and **AI4SE (AI
     <ul>
       <li><div class="leaf-wrap"><span class="nd nd-sub">Fault Diagnosis</span>
         <div class="pills">
-          <a class="pill" href="https://conf.researchr.org/profile/ase-2026/goutan">🔭 OpsLens<span class="v">ASE’26</span></a>
+          <a class="pill" href="https://arxiv.org/abs/2608.06790">🔭 OpsLens<span class="v">ASE’26</span></a>
           <a class="pill" href="https://arxiv.org/abs/2603.02032">🧠 MetaRCA<span class="v">FSE’26</span></a>
-          <a class="pill" href="https://conf.researchr.org/details/saner-2026/saner-2026-papers/47/ProfRCA-LLM-Enabled-Fine-grained-Root-Cause-Analysis-with-Continuous-Profiling-Data">📊 ProfRCA<span class="v">SANER’26</span></a>
+          <a class="pill" href="https://ieeexplore.ieee.org/document/11576678">📊 ProfRCA<span class="v">SANER’26</span></a>
         </div></div></li>
       <li><div class="leaf-wrap"><span class="nd nd-sub">Operations Intelligence</span>
         <div class="pills">
@@ -132,14 +132,14 @@ My research focuses on **SE4AI (LLM/Agent Reliability, LLMOps)** and **AI4SE (AI
 
 # <span class="anchor" id="selected-publications"></span>📝 Selected Publications <span style="white-space:nowrap; margin-left:8px;"><span class="badge" style="font-size:14px; background-color:#c00000; color:white; border-radius:999px; font-weight:600; margin-left:4px;">CCF A</span><span class="badge" style="font-size:14px; background-color:#f4bc42; color:white; border-radius:999px; font-weight:600; margin-left:4px;">CCF B</span><span class="badge" style="font-size:14px; background-color:#8bc23f; color:white; border-radius:999px; font-weight:600; margin-left:4px;">CCF C</span></span>
 
-- <span style="font-size:16px; font-weight:600;">AgentChaos: Chaos Engineering for Multi-Agent Systems via Programmatic Fault Injection</span>
+- <span style="font-size:16px; font-weight:600;">AgentChaos: Chaos Engineering for Agent Systems via Programmatic Fault Injection</span>
 
   <span style="font-size:14px;"> **<span style="color:#d32f2f;">Gou Tan</span>**, Zhensu Sun, Jieke Shi, Ting Zhang, Zilong He, Qingfu Wu, Shuai Liang, Weifeng Sun, Junda He, Pengfei Chen, Chuanfu Zhang, Lwin Khin Shar, David Lo. </span>
 
   <span class="badge" style="font-size:14px; background-color:#c00000; color:white; border-radius:999px; font-weight:600;">ASE’26</span> <span style="font-size:14px;"> *International Conference on Automated Software Engineering.* </span>
 
-  [[Paper](https://conf.researchr.org/profile/ase-2026/goutan)]
-  [Code]
+  [[Paper](https://arxiv.org/abs/2608.06790)]
+  [[Code](https://github.com/IntelligentDDS/AgentChaos)]
 
 - <span style="font-size:16px; font-weight:600;">LLMRCA: Multilevel Root Causes Analysis for LLM Applications Using Multimodal Observability Data</span>
 
@@ -165,7 +165,7 @@ My research focuses on **SE4AI (LLM/Agent Reliability, LLMOps)** and **AI4SE (AI
 
   <span class="badge" style="font-size:14px; background-color:#c00000; color:white; border-radius:999px; font-weight:600;">ASE’26</span> <span style="font-size:14px;"> *International Conference on Automated Software Engineering.* </span>
 
-  [[Paper](https://conf.researchr.org/profile/ase-2026/goutan)]
+  [[Paper](https://arxiv.org/abs/2608.06790)]
   [Code]
 
 - <span style="font-size:16px; font-weight:600;">MetaRCA: A Generalizable Root Cause Analysis Framework for Cloud-Native Systems Powered by Meta Causal Knowledge</span>
@@ -219,7 +219,7 @@ My research focuses on **SE4AI (LLM/Agent Reliability, LLMOps)** and **AI4SE (AI
 
   <span class="badge" style="font-size:14px; background-color:#f4bc42; color:white; border-radius:999px; font-weight:600;">SANER’26</span> <span style="font-size:14px;"> *IEEE International Conference on Software Analysis, Evolution and Reengineering.* </span>
 
-  [[Paper]](https://conf.researchr.org/details/saner-2026/saner-2026-papers/47/ProfRCA-LLM-Enabled-Fine-grained-Root-Cause-Analysis-with-Continuous-Profiling-Data)
+  [[Paper]](https://ieeexplore.ieee.org/document/11576678)
   [Code]
 
 - <span style="font-size:16px; font-weight:600;">MOTSAD: Multi-Objective Optimization for Time Series Anomaly Detection in Microservice</span>
